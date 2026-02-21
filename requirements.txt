@@ -584,9 +584,9 @@ fastapi-users-db-sqlalchemy==7.0.0 \
     --hash=sha256:5fceac018e7cfa69efc70834dd3035b3de7988eb4274154a0dbe8b14f5aa001e \
     --hash=sha256:6823eeedf8a92f819276a2b2210ef1dcfd71fe8b6e37f7b4da8d1c60e3dfd595
     # via fastapi-users
-fickling==0.1.4 \
-    --hash=sha256:110522385a30b7936c50c3860ba42b0605254df9d0ef6cbdaf0ad8fb455a6672 \
-    --hash=sha256:cb06bbb7b6a1c443eacf230ab7e212d8b4f3bb2333f307a8c94a144537018888
+fickling==0.1.8 \
+    --hash=sha256:25a0bc7acda76176a9087b405b05f7f5021f76079aa26c6fe3270855ec57d9bf \
+    --hash=sha256:97218785cfe00a93150808dcf9e3eb512371e0484e3ce0b05bc460b97240f292
     # via polyfile
 filelock==3.19.1 \
     --hash=sha256:66eda1888b0171c998b35be2bcc0f6d75c388a7ce20c3f3f37aa8e96c2dddf58 \
