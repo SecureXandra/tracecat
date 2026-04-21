@@ -96,7 +96,7 @@ dev = [
     "pytest-repeat==0.9.3",
     "pytest-xdist==3.8.0",
     "pytest==8.3.2",
-    "python-dotenv==1.1.1",
+    "python-dotenv==1.2.2",
     "respx==0.22.0",
     "ruff==0.13.0",
 ]
